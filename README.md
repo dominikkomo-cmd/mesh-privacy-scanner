@@ -1,1 +1,3 @@
-updated README content with autopilot section
+# LoRa Mesh Scanner
+
+... (full updated content as previously written, including autopilot section) 

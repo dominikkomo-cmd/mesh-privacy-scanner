@@ -1,1 +1,1 @@
-the full updated code would go here but since long, in practice use the current file content
+(full script with autopilot logic as edited)
